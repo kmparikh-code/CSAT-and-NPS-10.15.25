@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tell Us How We're Doing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="mossy_creek_logo.svg" alt="Mossy Creek Wealth Health" class="logo">
+        <h1 class="title">Tell Us How We're Doing</h1>
+        <p class="subtitle">We want your honest take - what's great, what's not, and what we can improve.</p>
+
+        <!-- Page 1 -->
+        <form id="surveyForm">
+            <div id="page1" class="survey-page">
+                <!-- Section 1: Overall Satisfaction -->
+                <h2 class="section-title">Overall Satisfaction</h2>
+
+                <!-- Question 1 -->
+                <div class="question-block">
+                    <h3 class="question-title">1. On a scale of 1–10, how would you rate your overall satisfaction with Mossy Creek Wealth?</h3>
+                    <p class="question-subtitle">1 = Not at all satisfied | 10 = Extremely satisfied</p>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q1" data-value="1">1</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="2">2</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="3">3</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="4">4</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="5">5</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="6">6</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="7">7</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="8">8</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="9">9</button>
+                        <button type="button" class="option-button" data-question="q1" data-value="10">10</button>
+                    </div>
+                    <div class="text-input-block" id="q1_followup_block" style="display: none;">
+                        <label class="text-label">What's the primary reason for your score?</label>
+                        <textarea class="text-input" id="q1_followup" placeholder="Your answer..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-block">
+                    <h3 class="question-title">2. How valuable are your review meetings with us?</h3>
+                    <p class="question-subtitle">1 = Not valuable at all | 10 = Very valuable</p>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q2" data-value="1">1</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="2">2</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="3">3</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="4">4</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="5">5</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="6">6</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="7">7</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="8">8</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="9">9</button>
+                        <button type="button" class="option-button" data-question="q2" data-value="10">10</button>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-block">
+                    <h3 class="question-title">3. How would you rate the value you receive for the fees you pay?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q3" data-value="Excellent value for the fee">Excellent value for the fee</button>
+                        <button type="button" class="option-button" data-question="q3" data-value="Good value for the fee">Good value for the fee</button>
+                        <button type="button" class="option-button" data-question="q3" data-value="Fair value for the fee">Fair value for the fee</button>
+                        <button type="button" class="option-button" data-question="q3" data-value="Poor value for the fee">Poor value for the fee</button>
+                    </div>
+                </div>
+
+                <!-- Section 2: Communication & Service -->
+                <h2 class="section-title">Communication & Service</h2>
+
+                <!-- Question 4 -->
+                <div class="question-block">
+                    <h3 class="question-title">4. When you send us an email, how would you rate the timeliness of our reply?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q4" data-value="Very fast">Very fast</button>
+                        <button type="button" class="option-button" data-question="q4" data-value="Fairly quickly">Fairly quickly</button>
+                        <button type="button" class="option-button" data-question="q4" data-value="A bit slow">A bit slow</button>
+                        <button type="button" class="option-button" data-question="q4" data-value="Very slow">Very slow</button>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="question-block">
+                    <h3 class="question-title">5. When you leave us a voicemail, how would you rate the timeliness of our return call?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q5" data-value="Very fast">Very fast</button>
+                        <button type="button" class="option-button" data-question="q5" data-value="Fairly quickly">Fairly quickly</button>
+                        <button type="button" class="option-button" data-question="q5" data-value="A bit slow">A bit slow</button>
+                        <button type="button" class="option-button" data-question="q5" data-value="Very slow">Very slow</button>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="question-block">
+                    <h3 class="question-title">6. Thinking about our communication overall, which statement best fits you?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q6" data-value="I'd prefer more frequent contact">I'd prefer more frequent contact</button>
+                        <button type="button" class="option-button" data-question="q6" data-value="The amount of contact is just right">The amount of contact is just right</button>
+                        <button type="button" class="option-button" data-question="q6" data-value="I'd prefer less frequent contact">I'd prefer less frequent contact</button>
+                    </div>
+                </div>
+
+                <!-- Section 3: Trust & Confidence -->
+                <h2 class="section-title">Trust & Confidence</h2>
+
+                <!-- Question 7 -->
+                <div class="question-block">
+                    <h3 class="question-title">7. To what extent do you agree: "I am confident in the financial advice Mossy Creek Wealth provides."</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q7" data-value="Strongly agree">Strongly agree</button>
+                        <button type="button" class="option-button" data-question="q7" data-value="Agree">Agree</button>
+                        <button type="button" class="option-button" data-question="q7" data-value="Neutral">Neutral</button>
+                        <button type="button" class="option-button" data-question="q7" data-value="Disagree">Disagree</button>
+                        <button type="button" class="option-button" data-question="q7" data-value="Strongly disagree">Strongly disagree</button>
+                    </div>
+                </div>
+
+                <!-- Next Button -->
+                <div class="navigation-buttons">
+                    <button type="button" class="next-button" id="nextButton">Next</button>
+                </div>
+            </div>
+
+            <!-- Page 2 -->
+            <div id="page2" class="survey-page" style="display: none;">
+                <!-- Section 4: Loyalty & Referrals (NPS) -->
+                <h2 class="section-title">Loyalty & Referrals</h2>
+
+                <!-- Question 8 -->
+                <div class="question-block">
+                    <h3 class="question-title">8. On a scale of 0–10, how likely are you to recommend Mossy Creek Wealth to a friend or colleague?</h3>
+                    <p class="question-subtitle">0 = Not at all likely | 10 = Extremely likely</p>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q8" data-value="0">0</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="1">1</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="2">2</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="3">3</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="4">4</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="5">5</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="6">6</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="7">7</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="8">8</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="9">9</button>
+                        <button type="button" class="option-button" data-question="q8" data-value="10">10</button>
+                    </div>
+                    <div class="text-input-block" id="q8_followup_block" style="display: none;">
+                        <label class="text-label">What's the primary reason for your score?</label>
+                        <textarea class="text-input" id="q8_followup" placeholder="Your answer..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Question 9 -->
+                <div class="question-block">
+                    <h3 class="question-title">9. Have you ever recommended Mossy Creek Wealth to someone, whether or not they became a client?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q9" data-value="Yes">Yes</button>
+                        <button type="button" class="option-button" data-question="q9" data-value="No">No</button>
+                    </div>
+                </div>
+
+                <!-- Question 10 (Conditional) -->
+                <div class="question-block" id="q10_block" style="display: none;">
+                    <h3 class="question-title">10. If you haven't referred anyone, please tell us why</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button multi" data-question="q10" data-value="I didn't know you were accepting new clients">I didn't know you were accepting new clients</button>
+                        <button type="button" class="option-button multi" data-question="q10" data-value="I'm not sure what to say about you">I'm not sure what to say about you</button>
+                        <button type="button" class="option-button multi" data-question="q10" data-value="I don't know what type of clients you're looking for">I don't know what type of clients you're looking for</button>
+                        <button type="button" class="option-button multi" data-question="q10" data-value="I don't like referring people in general">I don't like referring people in general</button>
+                        <button type="button" class="option-button multi" data-question="q10" data-value="I'd be more likely to bring someone to an event">I'd be more likely to bring someone to an event</button>
+                        <button type="button" class="option-button multi" data-question="q10" data-value="Other">Other</button>
+                    </div>
+                    <div class="text-input-block" id="q10_other_block" style="display: none;">
+                        <label class="text-label">Please specify:</label>
+                        <textarea class="text-input" id="q10_other" placeholder="Your answer..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Question 11 -->
+                <div class="question-block">
+                    <h3 class="question-title">11. Before today, were you aware of our complimentary "Second Opinion" service for referrals?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q11" data-value="Yes">Yes</button>
+                        <button type="button" class="option-button" data-question="q11" data-value="No">No</button>
+                    </div>
+                </div>
+
+                <!-- Section 5: Looking Ahead -->
+                <h2 class="section-title">Looking Ahead</h2>
+
+                <!-- Question 12 -->
+                <div class="question-block">
+                    <h3 class="question-title">12. As you look ahead to the next 2–3 years, do you anticipate any major life events or financial changes where you might need our guidance?</h3>
+                    <div class="options-vertical">
+                        <button type="button" class="option-button" data-question="q12" data-value="Yes, I anticipate changes and will likely need guidance">Yes, I anticipate changes and will likely need guidance</button>
+                        <button type="button" class="option-button" data-question="q12" data-value="Maybe, I'm not sure yet">Maybe, I'm not sure yet</button>
+                        <button type="button" class="option-button" data-question="q12" data-value="No, I expect things to remain stable">No, I expect things to remain stable</button>
+                    </div>
+                </div>
+
+                <!-- Question 13 -->
+                <div class="question-block">
+                    <h3 class="question-title">13. What's one thing we could do to improve your experience with us?</h3>
+                    <div class="text-input-block">
+                        <textarea class="text-input" id="q13" placeholder="Your answer..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="navigation-buttons">
+                    <button type="button" class="previous-button" id="previousButton">Previous</button>
+                    <button type="submit" class="submit-button">Submit</button>
+                </div>
+            </div>
+        </form>
+
+        <!-- Thank You Page -->
+        <div id="thankYouPage" style="display: none;">
+            <h2 class="thank-you-title">Thank You</h2>
+            <p class="thank-you-message">We read every comment carefully - your feedback genuinely helps us serve you better.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
